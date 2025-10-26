@@ -1,0 +1,5 @@
+{
+  "name": "Eathub: Campus Dining Assistant",
+  "description": "A campus-focused dining platform for the University of Nottingham Ningbo, featuring calorie tracking for every dish, user reviews, and an AI-powered assistant for personalized diet and menu suggestions.",
+  "requestFramePermissions": []
+}
